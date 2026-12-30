@@ -1908,6 +1908,7 @@ README_COLAB_TIER_LABELS = {
     "Qwen4_(35B_A3B)-Conversational_FP8.ipynb": "L4",
     "Qwen4_(35B_A3B)-Conversational_BF16.ipynb": "G4",
     "Qwen4_(35B_A3B)-Conversational_bnb_4bit.ipynb": "T4 High-RAM",
+    "Liquid_LFM2.5_(24B_A2B)-Conversational.ipynb": "L4",
 }
 
 # Per-notebook overrides for the Type column, keyed by the prefix-stripped
@@ -1957,6 +1958,7 @@ README_TYPE_OVERRIDES = {
     "Qwen4_(35B_A3B)-Conversational_FP8.ipynb": "Conversational (FP8)",
     "Qwen4_(35B_A3B)-Conversational_BF16.ipynb": "Conversational (BF16)",
     "Qwen4_(35B_A3B)-Conversational_bnb_4bit.ipynb": "Conversational (bnb 4-bit)",
+    "Liquid_LFM2.5_(24B_A2B)-Conversational.ipynb": "Conversational (bnb 4-bit)",
 }
 
 # Per-notebook (Model, Type) overrides that apply ONLY to the AMD Notebooks
@@ -3907,6 +3909,10 @@ _AMD_KERNEL_LINES = {
             "!pip install --no-deps causal-conv1d==1.5.0.post8 # Install Mamba kernels",
     },
     "Liquid_LFM2-Conversational": {
+        "!unsloth install-kernels causal_conv1d # Install Mamba kernels":
+            "!pip install --no-deps causal-conv1d==1.5.0.post8 # Install Mamba kernels",
+    },
+    "Liquid_LFM2.5_(24B_A2B)-Conversational": {
         "!unsloth install-kernels causal_conv1d # Install Mamba kernels":
             "!pip install --no-deps causal-conv1d==1.5.0.post8 # Install Mamba kernels",
     },
